@@ -1,11 +1,11 @@
-Welcome to the Grupo-34-8SOAT-FIAP wiki!
+Seja bem-vindo ao wiki do [Nome do Projeto]. Este espaço é dedicado a fornecer informações detalhadas, guias e recursos para ajudá-lo a entender e contribuir com nosso projeto.
 
 # Membros do Grupo
 
 **Jean Gabriel** <br />
 RM357155
 
-**Lucas Lindo de Sousa** <br />
+**Lucas Lindo** <br />
 RM357619
 
 **Rafael Neves** <br />
