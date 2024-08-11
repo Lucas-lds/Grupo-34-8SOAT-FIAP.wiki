@@ -1,7 +1,7 @@
-Cliente
+### Cliente
 Aquele que solicita um pedido por meio do Totem.
 
-Totem
+### Totem
 Dispositivo fixo onde o cliente pode visualizar o catálogo, criar pedidos e realizar o pagamento.
 
 Cardápio
