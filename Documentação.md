@@ -2,4 +2,5 @@
 Confira abaixo a documentação a referente ao Domain-Driven Design.
 
 ## Domain Storytelling <br />
-Clique no link abaixo para acessar.
+Clique no link abaixo para acessar. <br />
+[https://github.com/Lucas-lds/Grupo-34-8SOAT-FIAP/wiki/Domain-Storytelling](https://github.com/Lucas-lds/Grupo-34-8SOAT-FIAP/wiki/Domain-Storytelling)
