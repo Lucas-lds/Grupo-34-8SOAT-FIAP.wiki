@@ -15,3 +15,7 @@ Clique no link abaixo para acessar. <br />
 
 ## Modelagem de Domínio <br />
 Clique no link abaixo para acessar. <br />
+
+## Notion <br />
+Clique no link abaixo para acessar. <br />
+[https://www.notion.so/invite/bb4a0478652c647c6d7cf0cb52d85fd97f606bfb](https://www.notion.so/invite/bb4a0478652c647c6d7cf0cb52d85fd97f606bfb)
