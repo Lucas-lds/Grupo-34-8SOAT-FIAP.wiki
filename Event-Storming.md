@@ -1,1 +1,1 @@
-[page event-storming](https://miro.com/app/board/uXjVKFvfVYM=/?share_link_id=400250370790)
+[Miro event-storming](https://miro.com/app/board/uXjVKFvfVYM=/?share_link_id=400250370790)
