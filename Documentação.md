@@ -15,6 +15,7 @@ Clique no link abaixo para acessar. <br />
 
 ## Modelagem de Domínio <br />
 Clique no link abaixo para acessar. <br />
+[https://github.com/Lucas-lds/Grupo-34-8SOAT-FIAP/wiki/Modelagem-de-Domínio](https://github.com/Lucas-lds/Grupo-34-8SOAT-FIAP/wiki/Modelagem-de-Domínio)
 
 ## Notion <br />
 Clique no link abaixo para acessar. <br />
