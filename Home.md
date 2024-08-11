@@ -1,5 +1,4 @@
-# Bem-vindo ao FastFood API Wiki!
-Estamos muito felizes em recebê-lo no wiki do FastFood API. Este espaço é dedicado a fornecer informações detalhadas, guias e recursos para ajudá-lo a entender e contribuir com nosso projeto.
+Seja bem-vindo, estamos muito felizes em recebê-lo no wiki do FastFood API. Este espaço é dedicado a fornecer informações detalhadas, guias e recursos para ajudá-lo a entender e contribuir com nosso projeto.
 
 # Membros do Grupo
 
