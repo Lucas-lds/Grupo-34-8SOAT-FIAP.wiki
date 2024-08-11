@@ -8,3 +8,7 @@ Clique no link abaixo para acessar. <br />
 ## Event Storming <br />
 Clique no link abaixo para acessar. <br />
 [https://github.com/Lucas-lds/Grupo-34-8SOAT-FIAP/wiki/Event-Storming](https://github.com/Lucas-lds/Grupo-34-8SOAT-FIAP/wiki/Event-Storming)
+
+## Glossário da Linguagem Ubíqua <br />
+Clique no link abaixo para acessar. <br />
+[https://github.com/Lucas-lds/Grupo-34-8SOAT-FIAP/wiki/Glossário-da-Linguagem-Ubíqua](https://github.com/Lucas-lds/Grupo-34-8SOAT-FIAP/wiki/Glossário-da-Linguagem-Ubíqua)
