@@ -12,3 +12,6 @@ Clique no link abaixo para acessar. <br />
 ## Glossário da Linguagem Ubíqua <br />
 Clique no link abaixo para acessar. <br />
 [https://github.com/Lucas-lds/Grupo-34-8SOAT-FIAP/wiki/Glossário-da-Linguagem-Ubíqua](https://github.com/Lucas-lds/Grupo-34-8SOAT-FIAP/wiki/Glossário-da-Linguagem-Ubíqua)
+
+## Modelagem de Domínio <br />
+Clique no link abaixo para acessar. <br />
