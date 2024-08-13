@@ -19,4 +19,4 @@ Clique no link abaixo para acessar. <br />
 
 ## Notion <br />
 Clique no link abaixo para acessar. <br />
-[https://www.notion.so/invite/bb4a0478652c647c6d7cf0cb52d85fd97f606bfb](https://www.notion.so/invite/bb4a0478652c647c6d7cf0cb52d85fd97f606bfb)
+[https://sapphire-salmon-d68.notion.site/ede0d43c92a944c4a24a14848dd2c205?v=33b88fcb8a2b4be0ae1eecb17c6cf4f8](https://sapphire-salmon-d68.notion.site/ede0d43c92a944c4a24a14848dd2c205?v=33b88fcb8a2b4be0ae1eecb17c6cf4f8)
